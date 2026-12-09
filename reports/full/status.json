@@ -1,0 +1,16 @@
+{
+  "actual_gpu_seconds": 0,
+  "device": "cpu",
+  "elapsed_wall_seconds": 48257.710089083,
+  "family": "E4_REG_CONFIRM",
+  "family_unique_jobs": 24,
+  "final_test_jobs": 132,
+  "finished_test_jobs": 132,
+  "finished_training_jobs": 253,
+  "raw_training_jobs": 253,
+  "stage": "complete",
+  "started_at": "2026-10-26T18:54:52.507613+00:00",
+  "status": "succeeded",
+  "synthetic_test_only": false,
+  "unique_training_jobs": 240
+}

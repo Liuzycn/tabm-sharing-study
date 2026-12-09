@@ -1,0 +1,8 @@
+{
+  "allow_test_evaluation": true,
+  "approved_by": "user via current conversation instruction",
+  "authorization_mode": "prior user instruction to finish the complete pipeline; automatic freeze before access",
+  "manifest_hash": "4b50b1d8bce664f03de3b56e5f534a2cf6fbbe515f6eae592f1daced84701470",
+  "original_authorization_file": "manifests/session_full_authorization.json",
+  "original_authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41"
+}

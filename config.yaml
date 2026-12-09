@@ -1,0 +1,20 @@
+datasets: [california, diamond, churn]
+model:
+  k: 32
+  width: 256
+training:
+  max_epochs: -1
+  patience: 16
+  gradient_clipping_norm: 1.0
+seeds:
+  confirmation: [0, 1, 2]
+  screening: [1000]
+lr_factors: [0.3333333333333333, 1.0, 3.0]
+regularization:
+  - {id: R0, dropout: 0.0, weight_decay: 0.0}
+  - {id: R1, dropout: 0.1, weight_decay: 0.0}
+  - {id: R2, dropout: 0.3, weight_decay: 0.0}
+  - {id: R3, dropout: 0.0, weight_decay: 0.001}
+  - {id: R4, dropout: 0.0, weight_decay: 0.01}
+workers: 2
+threads_per_worker: 4

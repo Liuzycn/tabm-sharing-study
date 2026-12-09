@@ -1,0 +1,2914 @@
+{
+  "california/SSS": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "edf857f5b8f6f24c43d5330dcc28603fb2c13eeab17427965a5a9895f958c1f2",
+        "run_id": "8de26b104e13d9a45aee1bd2833182eac84c1506a510bc763cec24308042918b",
+        "validation_score": -0.4616767188686529
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "bb528e98766d63b32673a90e74673725f76f97cbcc966bce309968fffefb5969",
+        "run_id": "e991faf5536e9d1e1c7e47486347a562279c82666a1e1f323b55bcacfd2f298a",
+        "validation_score": -0.45448419938280193
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "0496fbc3ff94ae9bd9840be4b01474875335693f3140a0b1885ec205b602db7d",
+        "run_id": "3339428744b12daeb503c38276722fb06254df3070722b25ce0c5bdfc7b45409",
+        "validation_score": -0.46050377750651794
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "8ae1bcea678057d38fa05525e35a6ccf06dbe77fdf9b91bcce4f7254d3010d4a",
+        "run_id": "5208ac219e8acc19ae51a1dea514e9caa886bd2becfc36dbb61fefb6ce5d9f3f",
+        "validation_score": -0.4594809146645263
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "5e642bba82622ea68db2f51d26b7a0375ace5d4717ae0180c1dca71b14b2d09f",
+        "run_id": "8b7938dbc0c3282077dac1532b04a96ebe72b0fb4649a510ed2df79612e24cff",
+        "validation_score": -0.45863584643250216
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.1,
+        "id": "R1",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "california",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "california",
+          "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+          "k": 32,
+          "path": "artifacts/initialization/california/seed1000.pt",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "seed": 1000,
+          "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "SSS",
+        "model": {
+          "dropout": 0.1,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.000872489003621806,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "regression",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "bb528e98766d63b32673a90e74673725f76f97cbcc966bce309968fffefb5969",
+      "run_id": "e991faf5536e9d1e1c7e47486347a562279c82666a1e1f323b55bcacfd2f298a",
+      "validation_score": -0.45448419938280193
+    }
+  },
+  "california/SSU": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "9d3eb474ba11926baf922707d4715267e13932a4646cf53193f673f6ed65bf9c",
+        "run_id": "bac1364eba713532f4da8655e679e350c03eb6aca6e559f48b6a2e2ed55e6b69",
+        "validation_score": -0.46326002720676807
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "d23eb16bffce74df52b5103b8a35029d524c52ea35ed8b90cd9201fd4535490d",
+        "run_id": "74f18ca4ccd3c214fa6ea3a0831e5dfbe07046d84e094ae01310b76ee093be21",
+        "validation_score": -0.45785318744866427
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "e2376de5db88998313c0a16f21e597cdf6022cf98a86f20cf4df392a5f4dcdab",
+        "run_id": "841426f40df0cc3ab7b08cbc1d65c3b9a2e426648cedde0ec6bd78af4991c457",
+        "validation_score": -0.4622075747915
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "5774342c3744078a2381ac6ce871f9dc44c93d66650ef765ed9f8ce5066cbb20",
+        "run_id": "9889b0a2c2803d561fba2334ecd1699574eb2bf26d2bb0ee82b10a7f259e7b95",
+        "validation_score": -0.4633972428089031
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "972f64a351a33a34252e16c957a7b29e2a85108220531903ae0f70eeab760eab",
+        "run_id": "900ae5d2637b081c02a7ad0718c341fa157a6c2b6d970a924dfb68cee6e1433a",
+        "validation_score": -0.4638116495432955
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.1,
+        "id": "R1",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "california",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "california",
+          "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+          "k": 32,
+          "path": "artifacts/initialization/california/seed1000.pt",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "seed": 1000,
+          "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "SSU",
+        "model": {
+          "dropout": 0.1,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.000872489003621806,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "regression",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "d23eb16bffce74df52b5103b8a35029d524c52ea35ed8b90cd9201fd4535490d",
+      "run_id": "74f18ca4ccd3c214fa6ea3a0831e5dfbe07046d84e094ae01310b76ee093be21",
+      "validation_score": -0.45785318744866427
+    }
+  },
+  "california/USS": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "4fd479aed8d1627728fa19e6a570121692e7acc9dc98202b3df55a90757087d7",
+        "run_id": "e5bcc6be7dfe1566b86a790e1d735f3b51ff127e203adc7829de8f825f7bac89",
+        "validation_score": -0.480747760360627
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "330ac8a7a06c253babf4e316587bd415e7b981d7a753206eb39efe07fae98092",
+        "run_id": "94a756e45563890ff1c8e505bd9b06908dca396adf80c7672a4a40e210133610",
+        "validation_score": -0.47559146317178486
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "1812fdf266d959342fabd7009d438a12c23d8718c222dffaf2eb3a6495af3093",
+        "run_id": "f4e95fc1cd7589b0f41d0a3f92c0d62ecb36f50714cc99080747f0e410e79d69",
+        "validation_score": -0.4704367848430054
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "fd0cb2f88ed88dd98c7497220c9c952bb21d1fd9491c3609c2fea3a7b5e3bd65",
+        "run_id": "af650c27eddd2a25dc0b5138b075159a3354d0b4eb61bc11fa0453520fc9bcb7",
+        "validation_score": -0.4808892537900168
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "dafdb57c945c4c4221a630357e50699970aea7667e450dc7d08f05f5c214a091",
+        "run_id": "42e2443c942ea39cca317ee3bfe62af7e68d060fb39a98e57287ec1897a78bc1",
+        "validation_score": -0.48148073498282196
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.3,
+        "id": "R2",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "california",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "california",
+          "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+          "k": 32,
+          "path": "artifacts/initialization/california/seed1000.pt",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "seed": 1000,
+          "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "USS",
+        "model": {
+          "dropout": 0.3,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.000872489003621806,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "regression",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "1812fdf266d959342fabd7009d438a12c23d8718c222dffaf2eb3a6495af3093",
+      "run_id": "f4e95fc1cd7589b0f41d0a3f92c0d62ecb36f50714cc99080747f0e410e79d69",
+      "validation_score": -0.4704367848430054
+    }
+  },
+  "california/UUU": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "d4d46f57ba0c3e723ebbd1a1d229daa113236d19a473daa1f9b95e8cda5b0da2",
+        "run_id": "d16d80e6fc47d32683136e56b9515a86abe85e248589b2b43b19cfe66abd2098",
+        "validation_score": -0.4841742758302915
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "ae55fceabf876c07308a8f83f7c4ec12593689c658545e57308934667c8be271",
+        "run_id": "1a55f7ba44607184e8a11e1307b78578042fdb5e5da87efb05d40b1152ae6031",
+        "validation_score": -0.4803746305973518
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "42863185f7baab8283a1ac2f17b13db9fd203767eabb82d6d4f553b7fc3e39fd",
+        "run_id": "3a05df87790629a5dd282e472881fdc107ff4a96043e8cb15b1985e435784044",
+        "validation_score": -0.4711769938191928
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "524a9436cd9a9ebbc3ac07df564b264cdafe7101ee9ced739738583fde5aa214",
+        "run_id": "f8d8a67013fdfc9b77e8dbff8e96ff1307cc3d6bfc06ba62e6c64a8a85b02331",
+        "validation_score": -0.4846158958979034
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "california",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "california",
+            "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+            "k": 32,
+            "path": "artifacts/initialization/california/seed1000.pt",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "seed": 1000,
+            "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.000872489003621806,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "regression",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "9df6717a43398f3143cfcd5bc4a3e873f886fa7313e21af6e7d525e19373660b",
+        "run_id": "5fce7e1c222443fd6ac0cfea94d3e57387ab4e8d4161070b2589242b2dabe277",
+        "validation_score": -0.4853610995199075
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.3,
+        "id": "R2",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "california",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "california",
+          "file_hash": "fdc30c8169504c5a1d7ad6fce43b9ba6a428c8d0f52d0cef64a69dc0d1917d3f",
+          "k": 32,
+          "path": "artifacts/initialization/california/seed1000.pt",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "seed": 1000,
+          "state_hash": "496039329169086e5380262055f88424707cdf7c2fee787a923b0342d150da1c",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "UUU",
+        "model": {
+          "dropout": 0.3,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "0869e307950c00ab2b472e255c21266971f4d4964400d204bd9c984a23419d83",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "02e03ad5d72f31e7f76eadb0bf53d741810e119969401277139e6fe0d958f8bb",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.000872489003621806,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "regression",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "42863185f7baab8283a1ac2f17b13db9fd203767eabb82d6d4f553b7fc3e39fd",
+      "run_id": "3a05df87790629a5dd282e472881fdc107ff4a96043e8cb15b1985e435784044",
+      "validation_score": -0.4711769938191928
+    }
+  },
+  "churn/SSS": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "b4dc74d4b0dbde8acd2a57888b8af019833f6a0e7654b05a4b9613568eca39a4",
+        "run_id": "2329452c5e3a8f645f4f8b032ddd997a0e729962782d1c6cd23d4a72737fb1e2",
+        "validation_score": 0.871875
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "861c266b364956f9bfde2661c273139fe85e8fdcc062204db8ee2494523cf5b0",
+        "run_id": "03f579cba4a081de0ceccf04896bb2a5c50b8e8e5f81eaeeaa89199347231d28",
+        "validation_score": 0.8725
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "75e6cad39bfa68b364570ae9922fcf89a829f22a1164b87cc8942ccec2093aff",
+        "run_id": "ff459962178e2fd5e420b0ba537c45940482418dc441fc9cb17f82155e9ccc71",
+        "validation_score": 0.871875
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "79563dff4e941c58311a3adcb38d083acf751e901c82dd0cf89f56d2d453b361",
+        "run_id": "691a8f84b6b7499ab9fa3468ee5454412e01b01265ee4c0819bcd6b574f633e6",
+        "validation_score": 0.871875
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "91a6771f6d006ef0297ef3f77905d412efe192c84ad96a4e2471559394a5108f",
+        "run_id": "2ec197b57a3b3a7e841eddb1a9f3fd9e3736ee2233e14cb8371e01f9f5ad1d4c",
+        "validation_score": 0.873125
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.0,
+        "id": "R4",
+        "weight_decay": 0.01
+      },
+      "effective_config": {
+        "dataset_id": "churn",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "churn",
+          "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+          "k": 32,
+          "path": "artifacts/initialization/churn/seed1000.pt",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "seed": 1000,
+          "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "SSS",
+        "model": {
+          "dropout": 0.0,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.0007091576793635641,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "classification",
+          "weight_decay": 0.01
+        }
+      },
+      "job_id": "91a6771f6d006ef0297ef3f77905d412efe192c84ad96a4e2471559394a5108f",
+      "run_id": "2ec197b57a3b3a7e841eddb1a9f3fd9e3736ee2233e14cb8371e01f9f5ad1d4c",
+      "validation_score": 0.873125
+    }
+  },
+  "churn/SSU": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "40a8dbd859ed2b126fa5ee29dc46df13ada32800163916d22fcaad5b81d950e7",
+        "run_id": "ac309044829f8157c8964ecf1e8505b4de36a67f3b4edfa1c4b87f7ccde26491",
+        "validation_score": 0.870625
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "cc704f3f100f0eedd62b25508897ad0595b1e83a80a66ad7e287a2818030d9f0",
+        "run_id": "8dbecc749bc942ba9892586b5ff9f773a97a31805d3bf6083aa23726f0b0c4f1",
+        "validation_score": 0.875
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "3d000f3df57b422af25394dc16e45f341fff348d0192dd147613fe26efa930ed",
+        "run_id": "8486e870f08cc7679a672c58a039e0eb0fd0a8b094b79366de0f64e28a1c687e",
+        "validation_score": 0.871875
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "557e2624487312a42a2daa52b0b7411a7c3959367e4eb66e72d5ae0885e232bf",
+        "run_id": "ef21f07eefb6f1cee230c927f8d5c9a0cbe7257918dc5c37ecd67f200c45c1a9",
+        "validation_score": 0.871875
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "SSU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "12d8d76344172bf4aae3d9f5df6bfcc4b82c4040f5c7e7b973a20d00183c8119",
+        "run_id": "8639746d0bf100793d016c2005911eaf5962ef8451eac550cabe4b782d279e83",
+        "validation_score": 0.871875
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.1,
+        "id": "R1",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "churn",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "churn",
+          "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+          "k": 32,
+          "path": "artifacts/initialization/churn/seed1000.pt",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "seed": 1000,
+          "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "SSU",
+        "model": {
+          "dropout": 0.1,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.0007091576793635641,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "classification",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "cc704f3f100f0eedd62b25508897ad0595b1e83a80a66ad7e287a2818030d9f0",
+      "run_id": "8dbecc749bc942ba9892586b5ff9f773a97a31805d3bf6083aa23726f0b0c4f1",
+      "validation_score": 0.875
+    }
+  },
+  "churn/USS": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "daca11b205fb490004d72a034c51c20991da0683b6a28126701a077c83914179",
+        "run_id": "a7da630faef0d71bc837c1f2d746639e258d9a321263844a988e1641765dd9b7",
+        "validation_score": 0.864375
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "396b200c9ca3ffabadbbce5d3960c0a940569448c62b6f25ffc623c146940dc8",
+        "run_id": "d00cc0cca03a9167fa4ddadb9f89af1005833f0d255df0460cd7dae1c23ba1cf",
+        "validation_score": 0.865625
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "9a665a647c893bd1b92b187af1bbf4ce623bd532cb852ad0cedcf1a42930a92a",
+        "run_id": "b0e8bbca0ff9bd97198fe3c3f5cb7c19cb91c174c745de5fed2210b70b5ce8ca",
+        "validation_score": 0.86625
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "b2f92435f6e4e3ee991202073277d298cccd4eff99627ed20a19531a5f2d4fa6",
+        "run_id": "3c72fb735dd6937f6771c064bdc13854b32c083c8c16c0a6375928f3b42c8eda",
+        "validation_score": 0.86625
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "USS",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "9ebb54c31aeed4faab72e463fcad14033717b127f7de3019ad2d8626724936f8",
+        "run_id": "4ee8800ac6e586d2d40e9c40d8e8157af311875e20a73b5beb9b749cce0ff249",
+        "validation_score": 0.865625
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.3,
+        "id": "R2",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "churn",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "churn",
+          "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+          "k": 32,
+          "path": "artifacts/initialization/churn/seed1000.pt",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "seed": 1000,
+          "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "USS",
+        "model": {
+          "dropout": 0.3,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.0007091576793635641,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "classification",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "9a665a647c893bd1b92b187af1bbf4ce623bd532cb852ad0cedcf1a42930a92a",
+      "run_id": "b0e8bbca0ff9bd97198fe3c3f5cb7c19cb91c174c745de5fed2210b70b5ce8ca",
+      "validation_score": 0.86625
+    }
+  },
+  "churn/UUU": {
+    "candidates": [
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R0",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "538f1c30e7591787782a7fc8bfb9c1b8ea129a93e488d11a6ff1276202f5c8fc",
+        "run_id": "15116a30387b7127e2e2bc4ff288b2ffbaecd8bafab8d4b3fb75ce636c64362e",
+        "validation_score": 0.866875
+      },
+      {
+        "candidate": {
+          "dropout": 0.1,
+          "id": "R1",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.1,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "2b791ef5463e15e2be58e8889937e99938c8a6dab8a59b609174d6a506733ab7",
+        "run_id": "3eb605a84bded34362b4f3101c46e58f656616449aa88fd930652cf3c5b1f6a3",
+        "validation_score": 0.866875
+      },
+      {
+        "candidate": {
+          "dropout": 0.3,
+          "id": "R2",
+          "weight_decay": 0.0
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.3,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.0
+          }
+        },
+        "job_id": "c95bbb2a8a36fb0d5fc3ead3a642c1d787b9166177b74094114c8f803b0df675",
+        "run_id": "8256000170b8eb800e0a057e3d58f432099c4d44beff9c3a432aae722449b8b9",
+        "validation_score": 0.86625
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R3",
+          "weight_decay": 0.001
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.001
+          }
+        },
+        "job_id": "59f1b1a21283112e07524cbd84eb99c89bc6cf8669235c2787ffc8fdfc433cde",
+        "run_id": "3176dd54e2d0001c7908ffe62d0cf97c22b9f330cec05f9c8cb31b391162377f",
+        "validation_score": 0.866875
+      },
+      {
+        "candidate": {
+          "dropout": 0.0,
+          "id": "R4",
+          "weight_decay": 0.01
+        },
+        "effective_config": {
+          "dataset_id": "churn",
+          "device": "cpu",
+          "initialization": {
+            "blocks": 4,
+            "dataset_id": "churn",
+            "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+            "k": 32,
+            "path": "artifacts/initialization/churn/seed1000.pt",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "seed": 1000,
+            "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+            "training_executed": false,
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+            "width": 256
+          },
+          "mask": "UUU",
+          "model": {
+            "dropout": 0.0,
+            "k": 32,
+            "width": 256
+          },
+          "official_config": null,
+          "provenance": {
+            "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+            "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+            "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+            "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+            "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+            "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+            "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+          },
+          "synthetic_test_only": false,
+          "threads": 4,
+          "track": "controlled",
+          "training": {
+            "batch_size": 256,
+            "deterministic": true,
+            "eval_batch_size": 256,
+            "gradient_clipping_norm": 1.0,
+            "lr": 0.0007091576793635641,
+            "max_epochs": -1,
+            "patience": 16,
+            "rng_mode": "controlled",
+            "seed": 1000,
+            "share_training_batches": true,
+            "task": "classification",
+            "weight_decay": 0.01
+          }
+        },
+        "job_id": "a0865d1c8a6b96c0546fb560976997c54f9bc1fd31686cd519e16342f08d3d27",
+        "run_id": "cb087f808a3a7d7eb593a3311fa8bd16f695293dfe144ee9ce9612942f761d45",
+        "validation_score": 0.865625
+      }
+    ],
+    "selected": {
+      "candidate": {
+        "dropout": 0.0,
+        "id": "R0",
+        "weight_decay": 0.0
+      },
+      "effective_config": {
+        "dataset_id": "churn",
+        "device": "cpu",
+        "initialization": {
+          "blocks": 4,
+          "dataset_id": "churn",
+          "file_hash": "2fc3465d7b81a88a02296a2c4e58a657836b6e05bf07d0814bc0e9719c1b468b",
+          "k": 32,
+          "path": "artifacts/initialization/churn/seed1000.pt",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "seed": 1000,
+          "state_hash": "d36bebbce4297d3102e5f5d240a0889afee9c3db2fc8c0e0267566f8791dd0d8",
+          "training_executed": false,
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4",
+          "width": 256
+        },
+        "mask": "UUU",
+        "model": {
+          "dropout": 0.0,
+          "k": 32,
+          "width": 256
+        },
+        "official_config": null,
+        "provenance": {
+          "authorization_hash": "681a8e67252fc7c3dc33852f7bb21dc68c4043b201f5f41cd9a9d4fe9753fb41",
+          "environment_hash": "3e902a5c74644ca886770de8475dbe50cd7d7cfabdbd0fe0c05c142277cd6965",
+          "preprocessing_hash": "ec10719eb3111a007e2c6dd7ff4ab506010e3dd8d4fb64ce8768d842cf2d40dd",
+          "project_commit_or_patch_hash": "e1b1b996a01aa32dbf0177a74c8c90dbee3012560ccedb74f3858392c7ecc5f7",
+          "protocol_hash": "c303d309b5d3dda21b651f111da97133401bcb7af887d81c13bc4a39619cd821",
+          "split_hash": "b0dac0ed83b2210f859dee893828d7367198ce418609b29928aee52313f28937",
+          "upstream_commit": "28e47ae301c92ec37787dde1ce923a0793f405b4"
+        },
+        "synthetic_test_only": false,
+        "threads": 4,
+        "track": "controlled",
+        "training": {
+          "batch_size": 256,
+          "deterministic": true,
+          "eval_batch_size": 256,
+          "gradient_clipping_norm": 1.0,
+          "lr": 0.0007091576793635641,
+          "max_epochs": -1,
+          "patience": 16,
+          "rng_mode": "controlled",
+          "seed": 1000,
+          "share_training_batches": true,
+          "task": "classification",
+          "weight_decay": 0.0
+        }
+      },
+      "job_id": "538f1c30e7591787782a7fc8bfb9c1b8ea129a93e488d11a6ff1276202f5c8fc",
+      "run_id": "15116a30387b7127e2e2bc4ff288b2ffbaecd8bafab8d4b3fb75ce636c64362e",
+      "validation_score": 0.866875
+    }
+  }
+}
